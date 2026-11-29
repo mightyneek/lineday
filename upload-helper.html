@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Lineday screenshot helper</title>
+<p id="s">Loading screenshots…</p>
+<script>
+(async () => {
+  const names = ['1-today','2-write','3-journal','4-settings'];
+  const files = [];
+  for (const n of names) {
+    const r = await fetch(`screenshots-6.3/${n}.png`, {cache: 'no-store'});
+    files.push({name: n + '.png', blob: await r.blob()});
+  }
+  if (window.opener) {
+    window.opener.postMessage({lineday: files}, 'https://appstoreconnect.apple.com');
+    document.getElementById('s').textContent = 'Sent ' + files.length + ' screenshots. You can close this window.';
+  } else {
+    document.getElementById('s').textContent = 'Open this from App Store Connect.';
+  }
+})();
+</script>
