@@ -11,3 +11,5 @@ h2 { font-family: "New York", Georgia, serif; font-size: 1.3rem; margin-top:2.2e
 a { color: var(--accent); }
 .updated, footer { color: var(--muted); font-size: .9rem; }
 footer { margin-top: 56px; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); padding-top: 20px; }
+.store-button { display:inline-flex; align-items:center; gap:10px; background:var(--text); color:var(--bg); text-decoration:none; font-weight:600; padding:12px 20px; border-radius:12px; margin-top:8px; }
+.store-button:hover { opacity:.85; }
