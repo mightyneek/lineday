@@ -19,3 +19,7 @@ footer { margin-top: 56px; border-top: 1px solid color-mix(in srgb, var(--muted)
 .release li { margin-bottom: .6em; }
 .news { background: color-mix(in srgb, var(--accent) 12%, transparent); border-radius: 12px; padding: 12px 16px; }
 .news a { font-weight: 600; text-decoration: none; }
+.release-video { float:right; width:170px; margin:4px 0 16px 24px; border-radius:22px; overflow:hidden; line-height:0; box-shadow:0 10px 30px rgba(0,0,0,.18); }
+.release-video video { width:100%; height:auto; display:block; }
+.release { clear:both; }
+@media (max-width: 560px) { .release-video { float:none; display:block; width:200px; margin:8px auto 20px; } }

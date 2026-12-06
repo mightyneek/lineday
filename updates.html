@@ -6,7 +6,7 @@
 <title>Lineday · What's New</title>
 <meta name="description" content="What's new in each version of Lineday, the one-sentence-a-day journal for iPhone.">
 <meta name="apple-itunes-app" content="app-id=6840664528">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main>
@@ -17,6 +17,9 @@
 
   <article class="release" id="v1.3">
     <h2>Version 1.3 <span class="release-date">December 5, 2026</span></h2>
+    <a class="release-video" href="https://apps.apple.com/us/app/lineday/id6840664528" aria-label="Lineday 1.3 on the App Store">
+      <video src="lineday-1.3.mp4" poster="lineday-1.3-poster.jpg" width="540" height="960" autoplay muted loop playsinline preload="metadata"></video>
+    </a>
     <ul>
       <li><strong>iCloud Backup.</strong> Your journal is now backed up to your own iCloud. Delete the app or get a new iPhone and your lines and photos come back on their own. Only you can see them.</li>
       <li><strong>Drop a line.</strong> Share any day's line as an image, with its photo. Tap Share on Today, or swipe right on a line in your Journal.</li>
@@ -46,5 +49,11 @@
 
   <footer><a href="index.html">Lineday Support</a> · <a href="privacy.html">Privacy Policy</a> · © 2026 Nick Ingrao</footer>
 </main>
+<script>
+// People who ask for less motion get the still image instead of the looping clip.
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.release-video video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+}
+</script>
 </body>
 </html>
