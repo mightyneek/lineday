@@ -19,7 +19,9 @@ footer { margin-top: 56px; border-top: 1px solid color-mix(in srgb, var(--muted)
 .release li { margin-bottom: .6em; }
 .news { background: color-mix(in srgb, var(--accent) 12%, transparent); border-radius: 12px; padding: 12px 16px; }
 .news a { font-weight: 600; text-decoration: none; }
-.release-video { float:right; width:170px; margin:4px 0 16px 24px; border-radius:22px; overflow:hidden; line-height:0; box-shadow:0 10px 30px rgba(0,0,0,.18); }
-.release-video video { width:100%; height:auto; display:block; }
-.release { clear:both; }
-@media (max-width: 560px) { .release-video { float:none; display:block; width:200px; margin:8px auto 20px; } }
+.release-card { display:flex; align-items:center; gap:6px; background:#12100e; color:#f3eee8; text-decoration:none; border-radius:16px; padding:6px 20px 6px 6px; margin:4px 0 20px; overflow:hidden; }
+.release-card video { width:104px; height:104px; flex:none; display:block; -webkit-mask-image:radial-gradient(closest-side, #000 62%, transparent 100%); mask-image:radial-gradient(closest-side, #000 62%, transparent 100%); }
+.release-card > span { display:flex; flex-direction:column; line-height:1.35; }
+.release-card strong { font-family:"New York", Georgia, serif; font-size:1.15rem; }
+.release-card span span { color:#f4996b; font-size:.95rem; font-weight:600; }
+@media (prefers-color-scheme: dark) { .release-card { background:#0c0b0a; box-shadow:inset 0 0 0 1px rgba(255,255,255,.08); } }
